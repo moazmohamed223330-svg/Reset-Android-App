@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1010501037438",
+    "project_id": "reset-b3ecf",
+    "storage_bucket": "reset-b3ecf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010501037438:android:13abe3e88513470e17572f",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7sUppD0FVnTqAU-_Z3S5Gbjiesi-dgkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
